@@ -1,0 +1,21 @@
+# Credentials — never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Logs (keep sample logs but ignore generated ones)
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
